@@ -1,0 +1,312 @@
+{
+ "title": "Example Shop : desk lamp",
+ "tree": {
+  "text": "",
+  "heading": false,
+  "children": [
+   {
+    "text": "1-5 of 240 results for desk lamp",
+    "heading": true,
+    "children": []
+   },
+   {
+    "text": "",
+    "heading": false,
+    "children": [
+     {
+      "text": "",
+      "heading": false,
+      "children": [
+       {
+        "text": "Brightwell Clip Lamp, white",
+        "item": 0,
+        "heading": true,
+        "children": []
+       },
+       {
+        "text": "4.1 out of 5 stars",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "812 ratings",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "$14.90",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Add to cart",
+        "item": 1,
+        "heading": false,
+        "children": []
+       }
+      ]
+     },
+     {
+      "text": "",
+      "heading": false,
+      "children": [
+       {
+        "text": "Lumo Folding Desk Lamp with dimmer",
+        "item": 2,
+        "heading": true,
+        "children": []
+       },
+       {
+        "text": "4.6 out of 5 stars",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "5,120 ratings",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "$32.00",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "List Price: $45.00",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Add to cart",
+        "item": 3,
+        "heading": false,
+        "children": []
+       }
+      ]
+     },
+     {
+      "text": "",
+      "heading": false,
+      "children": [
+       {
+        "text": "Orrery Brass Lamp",
+        "item": 4,
+        "heading": true,
+        "children": []
+       },
+       {
+        "text": "4.8 out of 5 stars",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "64 ratings",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "$89.00",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Add to cart",
+        "item": 5,
+        "heading": false,
+        "children": []
+       }
+      ]
+     },
+     {
+      "text": "",
+      "heading": false,
+      "children": [
+       {
+        "text": "Brightwell Tall Desk Lamp",
+        "item": 6,
+        "heading": true,
+        "children": []
+       },
+       {
+        "text": "4.3 out of 5 stars",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "1,930 ratings",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "$27.50",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Add to cart",
+        "item": 7,
+        "heading": false,
+        "children": []
+       }
+      ]
+     },
+     {
+      "text": "",
+      "heading": false,
+      "children": [
+       {
+        "text": "Pinecone Night Lamp",
+        "item": 8,
+        "heading": true,
+        "children": []
+       },
+       {
+        "text": "4.0 out of 5 stars",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "11 ratings",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Currently unavailable",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Add to cart",
+        "item": 9,
+        "heading": false,
+        "children": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "label": "Brightwell Clip Lamp, white",
+   "kind": "link",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": true,
+   "enabled": true,
+   "opens": false
+  },
+  {
+   "label": "Add to cart",
+   "kind": "button",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": false,
+   "enabled": true,
+   "opens": true
+  },
+  {
+   "label": "Lumo Folding Desk Lamp with dimmer",
+   "kind": "link",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": true,
+   "enabled": true,
+   "opens": false
+  },
+  {
+   "label": "Add to cart",
+   "kind": "button",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": false,
+   "enabled": true,
+   "opens": true
+  },
+  {
+   "label": "Orrery Brass Lamp",
+   "kind": "link",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": true,
+   "enabled": true,
+   "opens": false
+  },
+  {
+   "label": "Add to cart",
+   "kind": "button",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": false,
+   "enabled": true,
+   "opens": true
+  },
+  {
+   "label": "Brightwell Tall Desk Lamp",
+   "kind": "link",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": true,
+   "enabled": true,
+   "opens": false
+  },
+  {
+   "label": "Add to cart",
+   "kind": "button",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": false,
+   "enabled": true,
+   "opens": true
+  },
+  {
+   "label": "Pinecone Night Lamp",
+   "kind": "link",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": true,
+   "enabled": true,
+   "opens": false
+  },
+  {
+   "label": "Add to cart",
+   "kind": "button",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": false,
+   "enabled": true,
+   "opens": true
+  }
+ ]
+}

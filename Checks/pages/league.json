@@ -1,0 +1,327 @@
+{
+ "title": "Hill League table - Example Sport",
+ "tree": {
+  "text": "",
+  "heading": false,
+  "children": [
+   {
+    "text": "Hill League",
+    "heading": true,
+    "children": []
+   },
+   {
+    "text": "",
+    "heading": false,
+    "children": [
+     {
+      "text": "",
+      "heading": false,
+      "children": [
+       {
+        "text": "Team",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Played",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Won",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Drawn",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Lost",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Goals For",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Goals Against",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Goal Difference",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "Points",
+        "heading": false,
+        "children": []
+       }
+      ]
+     },
+     {
+      "text": "",
+      "heading": false,
+      "children": [
+       {
+        "text": "Ashford Owls",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "17",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "11",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "4",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "2",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "33",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "12",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "21",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "37",
+        "heading": false,
+        "children": []
+       }
+      ]
+     },
+     {
+      "text": "",
+      "heading": false,
+      "children": [
+       {
+        "text": "Brook Rovers",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "17",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "11",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "2",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "4",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "36",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "18",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "18",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "35",
+        "heading": false,
+        "children": []
+       }
+      ]
+     },
+     {
+      "text": "",
+      "heading": false,
+      "children": [
+       {
+        "text": "Cinder Hill",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "17",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "8",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "5",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "4",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "27",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "20",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "7",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "29",
+        "heading": false,
+        "children": []
+       }
+      ]
+     },
+     {
+      "text": "",
+      "heading": false,
+      "children": [
+       {
+        "text": "Dunmere Town",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "17",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "5",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "3",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "9",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "19",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "29",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "-10",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "18",
+        "heading": false,
+        "children": []
+       }
+      ]
+     },
+     {
+      "text": "",
+      "heading": false,
+      "children": [
+       {
+        "text": "Eastgate Athletic",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "17",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "2",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "4",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "11",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "11",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "38",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "-27",
+        "heading": false,
+        "children": []
+       },
+       {
+        "text": "10",
+        "heading": false,
+        "children": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "items": []
+}

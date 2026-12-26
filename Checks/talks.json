@@ -1,0 +1,9 @@
+{"sizes": {"flights": 7, "hotels": 5, "shop": 5, "videos": 4},
+ "talks": [
+  {"page": "flights", "says": [["which of these is cheapest", "Air Juniper at 412 dollars, 1 stop, leaving at 9:00 PM"], ["and the fastest?", "Paper Plane, 2 hours 55 minutes"], ["how long is it", "2 hours 55 minutes"], ["when does it land", "4:15 AM"], ["what's the cheapest nonstop flight", "Northwind at 455 dollars"], ["which one leaves earliest", "1:15 AM: Paper Plane"], ["what's the second cheapest", "Kitefly at 431"], ["is there anything under 420", "Yes, one: Air Juniper"], ["how many are nonstop", "5 of the 7"]]},
+  {"page": "hotels", "says": [["which one is the cheapest", "Station Rooms at 74"], ["what about one rated over 8.5", "Hotel Tamarind Court at 118"], ["which hotel is closest to the centre", "Harbour Lantern Hotel, 0.6 km"], ["how many properties are there", "128 properties"]]},
+  {"page": "shop", "says": [["what's the cheapest lamp here", "Brightwell Clip Lamp"], ["which one has the most reviews", "Lumo Folding Desk Lamp"], ["how many results are there", "240"]]},
+  {"page": "league", "says": [["how many points does Cinder Hill have", "Cinder Hill: 29"], ["who has the most points", "Ashford Owls, with 37"], ["who has scored the fewest goals", "Eastgate Athletic"], ["how many games has Dunmere Town won", "Dunmere Town: 5"]]},
+  {"page": "videos", "says": [["which is the newest video", "1 day ago"], ["which one has the most views", "7.3M"], ["how long is the second one", "1 hour"]]},
+  {"page": "product", "says": [["how much is this", "16-inch: 620 dollars, 20-inch: 740"], ["how much is the 20 inch", "740"]]}
+ ]}

@@ -1,0 +1,16 @@
+.build/
+build/
+.DS_Store
+__pycache__/
+*.pyc
+
+# Never publish what the app learned about someone, or pages saved from a real browser.
+calibration*.json
+clicks*.json
+practice*.json
+mistakes*.json
+gestures*.json
+*.log
+/private/
+/build.local
+/Checks/own/

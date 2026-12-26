@@ -1,0 +1,94 @@
+{
+ "title": "Buy the Foldaway Bicycle - Example Cycles",
+ "tree": {
+  "text": "",
+  "heading": false,
+  "children": [
+   {
+    "text": "Foldaway Bicycle",
+    "heading": true,
+    "children": []
+   },
+   {
+    "text": "Choose your size",
+    "heading": false,
+    "children": []
+   },
+   {
+    "text": "",
+    "heading": false,
+    "children": [
+     {
+      "text": "16-inch",
+      "heading": true,
+      "children": []
+     },
+     {
+      "text": "From $620",
+      "heading": false,
+      "children": []
+     },
+     {
+      "text": "Select 16-inch",
+      "item": 0,
+      "heading": false,
+      "children": []
+     }
+    ]
+   },
+   {
+    "text": "",
+    "heading": false,
+    "children": [
+     {
+      "text": "20-inch",
+      "heading": true,
+      "children": []
+     },
+     {
+      "text": "From $740",
+      "heading": false,
+      "children": []
+     },
+     {
+      "text": "Select 20-inch",
+      "item": 1,
+      "heading": false,
+      "children": []
+     }
+    ]
+   },
+   {
+    "text": "Free delivery in 5 days.",
+    "heading": false,
+    "children": []
+   }
+  ]
+ },
+ "items": [
+  {
+   "label": "Select 16-inch",
+   "kind": "button",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": false,
+   "enabled": true,
+   "opens": true
+  },
+  {
+   "label": "Select 20-inch",
+   "kind": "button",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": false,
+   "enabled": true,
+   "opens": true
+  }
+ ]
+}

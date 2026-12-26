@@ -1,0 +1,1376 @@
+{
+ "minimised": [
+  {
+   "file": "000.m4a",
+   "words": "Out of your way, Master Bruce."
+  },
+  {
+   "file": "001.m4a",
+   "words": "Minimised."
+  },
+  {
+   "file": "002.m4a",
+   "words": "Done, it's put away."
+  }
+ ],
+ "back": [
+  {
+   "file": "003.m4a",
+   "words": "Here it is."
+  },
+  {
+   "file": "004.m4a",
+   "words": "Back again, Master Bruce."
+  },
+  {
+   "file": "005.m4a",
+   "words": "Restored."
+  }
+ ],
+ "full": [
+  {
+   "file": "006.m4a",
+   "words": "Full screen."
+  },
+  {
+   "file": "007.m4a",
+   "words": "Full screen, Master Bruce."
+  },
+  {
+   "file": "008.m4a",
+   "words": "Done, the whole screen is yours."
+  }
+ ],
+ "already full": [
+  {
+   "file": "009.m4a",
+   "words": "It's already full screen."
+  }
+ ],
+ "left full": [
+  {
+   "file": "010.m4a",
+   "words": "Back to a normal window."
+  },
+  {
+   "file": "011.m4a",
+   "words": "Done, out of full screen."
+  }
+ ],
+ "larger": [
+  {
+   "file": "012.m4a",
+   "words": "That's as large as it goes."
+  }
+ ],
+ "closed": [
+  {
+   "file": "013.m4a",
+   "words": "Closed."
+  },
+  {
+   "file": "014.m4a",
+   "words": "Closed, Master Bruce."
+  },
+  {
+   "file": "015.m4a",
+   "words": "Done, that's closed."
+  }
+ ],
+ "new tab": [
+  {
+   "file": "017.m4a",
+   "words": "A new tab for you."
+  }
+ ],
+ "tab closed": [
+  {
+   "file": "018.m4a",
+   "words": "Tab closed."
+  },
+  {
+   "file": "019.m4a",
+   "words": "Done, that tab is closed."
+  }
+ ],
+ "search": [
+  {
+   "file": "020.m4a",
+   "words": "Searching now."
+  },
+  {
+   "file": "021.m4a",
+   "words": "Right away, Master Bruce."
+  },
+  {
+   "file": "022.m4a",
+   "words": "Let's see what we can find."
+  }
+ ],
+ "laptop": [
+  {
+   "file": "023.m4a",
+   "words": "You're on the laptop."
+  },
+  {
+   "file": "024.m4a",
+   "words": "Over to the laptop."
+  }
+ ],
+ "screen": [
+  {
+   "file": "025.m4a",
+   "words": "Screen switched."
+  },
+  {
+   "file": "026.m4a",
+   "words": "Done, you're on that screen."
+  }
+ ],
+ "opened": [
+  {
+   "file": "027.m4a",
+   "words": "Right away."
+  },
+  {
+   "file": "028.m4a",
+   "words": "It's open."
+  },
+  {
+   "file": "029.m4a",
+   "words": "Certainly, Master Bruce."
+  }
+ ],
+ "all": [
+  {
+   "file": "030.m4a",
+   "words": "All done, Master Bruce."
+  },
+  {
+   "file": "031.m4a",
+   "words": "All done."
+  },
+  {
+   "file": "032.m4a",
+   "words": "Done, every step."
+  }
+ ],
+ "videos": [
+  {
+   "file": "033.m4a",
+   "words": "Here are the videos."
+  },
+  {
+   "file": "034.m4a",
+   "words": "Your videos, Master Bruce."
+  }
+ ],
+ "noted": [
+  {
+   "file": "035.m4a",
+   "words": "Noted."
+  },
+  {
+   "file": "036.m4a",
+   "words": "It's in your notes."
+  },
+  {
+   "file": "037.m4a",
+   "words": "Noted, Master Bruce."
+  }
+ ],
+ "looking": [
+  {
+   "file": "038.m4a",
+   "words": "Hmm. Let me see."
+  },
+  {
+   "file": "039.m4a",
+   "words": "Ah, one moment, Master Bruce."
+  },
+  {
+   "file": "040.m4a",
+   "words": "Um, let me look into that."
+  },
+  {
+   "file": "041.m4a",
+   "words": "Let me find out for you."
+  }
+ ],
+ "no answer": [
+  {
+   "file": "042.m4a",
+   "words": "Hmm. I couldn't get an answer just now."
+  },
+  {
+   "file": "043.m4a",
+   "words": "Ah. No answer on that one, I'm sorry."
+  }
+ ],
+ "answers off": [
+  {
+   "file": "044.m4a",
+   "words": "Answers are switched off."
+  }
+ ],
+ "unknown": [
+  {
+   "file": "045.m4a",
+   "words": "Ah. I can't do that one yet, I'm afraid."
+  },
+  {
+   "file": "046.m4a",
+   "words": "I'm sorry, could you say that again?"
+  },
+  {
+   "file": "047.m4a",
+   "words": "Hmm, once more, please, Master Bruce."
+  }
+ ],
+ "no window": [
+  {
+   "file": "048.m4a",
+   "words": "There's no window on this screen."
+  },
+  {
+   "file": "049.m4a",
+   "words": "Nothing is open here."
+  }
+ ],
+ "won't minimise": [
+  {
+   "file": "050.m4a",
+   "words": "This one won't minimise."
+  }
+ ],
+ "won't grow": [
+  {
+   "file": "051.m4a",
+   "words": "This one won't get any larger."
+  }
+ ],
+ "not full": [
+  {
+   "file": "052.m4a",
+   "words": "It isn't in full screen."
+  }
+ ],
+ "won't leave": [
+  {
+   "file": "053.m4a",
+   "words": "It won't leave full screen."
+  }
+ ],
+ "nothing to close": [
+  {
+   "file": "054.m4a",
+   "words": "There's nothing to close here."
+  }
+ ],
+ "won't close": [
+  {
+   "file": "055.m4a",
+   "words": "Hmm. It won't close, I'm sorry."
+  }
+ ],
+ "nothing back": [
+  {
+   "file": "057.m4a",
+   "words": "Nothing is minimised here."
+  }
+ ],
+ "no screen": [
+  {
+   "file": "058.m4a",
+   "words": "I can't find that screen."
+  }
+ ],
+ "no scroll": [
+  {
+   "file": "059.m4a",
+   "words": "There's nothing to scroll here."
+  }
+ ],
+ "last": [
+  {
+   "file": "060.m4a",
+   "words": "That's the last desktop."
+  },
+  {
+   "file": "061.m4a",
+   "words": "Nothing further that way."
+  }
+ ],
+ "first": [
+  {
+   "file": "062.m4a",
+   "words": "That's the first desktop."
+  },
+  {
+   "file": "063.m4a",
+   "words": "You're already at the first one."
+  }
+ ],
+ "only": [
+  {
+   "file": "064.m4a",
+   "words": "There's only one desktop here."
+  }
+ ],
+ "didn't move": [
+  {
+   "file": "065.m4a",
+   "words": "The desktop didn't move."
+  }
+ ],
+ "not found": [
+  {
+   "file": "066.m4a",
+   "words": "Hmm. I can't find that one."
+  },
+  {
+   "file": "067.m4a",
+   "words": "Ah, I couldn't find that, Master Bruce."
+  }
+ ],
+ "search what": [
+  {
+   "file": "068.m4a",
+   "words": "What shall I search for?"
+  }
+ ],
+ "busy": [
+  {
+   "file": "069.m4a",
+   "words": "One moment, still on the last one."
+  }
+ ],
+ "permission": [
+  {
+   "file": "070.m4a",
+   "words": "I need your permission first. It's in the settings."
+  }
+ ],
+ "failed": [
+  {
+   "file": "071.m4a",
+   "words": "Ah. That didn't work, I'm sorry."
+  },
+  {
+   "file": "072.m4a",
+   "words": "Hmm. I'm afraid that didn't work."
+  }
+ ],
+ "open safari": [
+  {
+   "file": "073.m4a",
+   "words": "Safari's open."
+  },
+  {
+   "file": "074.m4a",
+   "words": "Here's Safari."
+  }
+ ],
+ "open google chrome": [
+  {
+   "file": "075.m4a",
+   "words": "Google Chrome's open."
+  },
+  {
+   "file": "076.m4a",
+   "words": "Here's Google Chrome."
+  }
+ ],
+ "open firefox": [
+  {
+   "file": "077.m4a",
+   "words": "Firefox's open."
+  },
+  {
+   "file": "078.m4a",
+   "words": "Here's Firefox."
+  }
+ ],
+ "open comet": [
+  {
+   "file": "079.m4a",
+   "words": "Comet's open."
+  },
+  {
+   "file": "080.m4a",
+   "words": "Here's Comet."
+  }
+ ],
+ "open cursor": [
+  {
+   "file": "081.m4a",
+   "words": "Cursor's open."
+  },
+  {
+   "file": "082.m4a",
+   "words": "Here's Cursor."
+  }
+ ],
+ "open claude": [
+  {
+   "file": "084.m4a",
+   "words": "Here's Claude."
+  }
+ ],
+ "open obsidian": [
+  {
+   "file": "085.m4a",
+   "words": "Obsidian's open."
+  },
+  {
+   "file": "086.m4a",
+   "words": "Here's Obsidian."
+  }
+ ],
+ "open granola": [
+  {
+   "file": "087.m4a",
+   "words": "Granola's open."
+  },
+  {
+   "file": "088.m4a",
+   "words": "Here's Granola."
+  }
+ ],
+ "open keynote": [
+  {
+   "file": "089.m4a",
+   "words": "Keynote's open."
+  },
+  {
+   "file": "090.m4a",
+   "words": "Here's Keynote."
+  }
+ ],
+ "open numbers": [
+  {
+   "file": "091.m4a",
+   "words": "Done, Numbers is open."
+  },
+  {
+   "file": "092.m4a",
+   "words": "Here's Numbers."
+  }
+ ],
+ "open pages": [
+  {
+   "file": "093.m4a",
+   "words": "Done, Pages is open."
+  },
+  {
+   "file": "094.m4a",
+   "words": "Here's Pages."
+  }
+ ],
+ "open garageband": [
+  {
+   "file": "095.m4a",
+   "words": "GarageBand's open."
+  },
+  {
+   "file": "096.m4a",
+   "words": "Here's GarageBand."
+  }
+ ],
+ "open app store": [
+  {
+   "file": "097.m4a",
+   "words": "The App Store's open."
+  },
+  {
+   "file": "098.m4a",
+   "words": "Here's the App Store."
+  }
+ ],
+ "open books": [
+  {
+   "file": "099.m4a",
+   "words": "Done, Books is open."
+  },
+  {
+   "file": "100.m4a",
+   "words": "Here's Books."
+  }
+ ],
+ "open calculator": [
+  {
+   "file": "101.m4a",
+   "words": "Calculator's open."
+  },
+  {
+   "file": "102.m4a",
+   "words": "Here's Calculator."
+  }
+ ],
+ "open calendar": [
+  {
+   "file": "103.m4a",
+   "words": "Calendar's open."
+  },
+  {
+   "file": "104.m4a",
+   "words": "Here's Calendar."
+  }
+ ],
+ "open clock": [
+  {
+   "file": "105.m4a",
+   "words": "Clock's open."
+  },
+  {
+   "file": "106.m4a",
+   "words": "Here's Clock."
+  }
+ ],
+ "open contacts": [
+  {
+   "file": "107.m4a",
+   "words": "Done, Contacts is open."
+  },
+  {
+   "file": "108.m4a",
+   "words": "Here's Contacts."
+  }
+ ],
+ "open facetime": [
+  {
+   "file": "109.m4a",
+   "words": "Face Time's open."
+  },
+  {
+   "file": "110.m4a",
+   "words": "Here's Face Time."
+  }
+ ],
+ "open finder": [
+  {
+   "file": "111.m4a",
+   "words": "Finder's open."
+  },
+  {
+   "file": "112.m4a",
+   "words": "Here's Finder."
+  }
+ ],
+ "open freeform": [
+  {
+   "file": "113.m4a",
+   "words": "Freeform's open."
+  },
+  {
+   "file": "114.m4a",
+   "words": "Here's Freeform."
+  }
+ ],
+ "open journal": [
+  {
+   "file": "115.m4a",
+   "words": "Journal's open."
+  }
+ ],
+ "open mail": [
+  {
+   "file": "117.m4a",
+   "words": "Mail's open."
+  },
+  {
+   "file": "118.m4a",
+   "words": "Here's Mail."
+  }
+ ],
+ "open maps": [
+  {
+   "file": "119.m4a",
+   "words": "Done, Maps is open."
+  },
+  {
+   "file": "120.m4a",
+   "words": "Here's Maps."
+  }
+ ],
+ "open messages": [
+  {
+   "file": "121.m4a",
+   "words": "Done, Messages is open."
+  },
+  {
+   "file": "122.m4a",
+   "words": "Here's Messages."
+  }
+ ],
+ "open music": [
+  {
+   "file": "123.m4a",
+   "words": "Music's open."
+  }
+ ],
+ "open news": [
+  {
+   "file": "125.m4a",
+   "words": "Done, News is open."
+  }
+ ],
+ "open notes": [
+  {
+   "file": "127.m4a",
+   "words": "Done, Notes is open."
+  },
+  {
+   "file": "128.m4a",
+   "words": "Here's Notes."
+  }
+ ],
+ "open passwords": [
+  {
+   "file": "129.m4a",
+   "words": "Done, Passwords is open."
+  },
+  {
+   "file": "130.m4a",
+   "words": "Here's Passwords."
+  }
+ ],
+ "open photos": [
+  {
+   "file": "131.m4a",
+   "words": "Done, Photos is open."
+  },
+  {
+   "file": "132.m4a",
+   "words": "Here's Photos."
+  }
+ ],
+ "open podcasts": [
+  {
+   "file": "133.m4a",
+   "words": "Done, Podcasts is open."
+  },
+  {
+   "file": "134.m4a",
+   "words": "Here's Podcasts."
+  }
+ ],
+ "open preview": [
+  {
+   "file": "135.m4a",
+   "words": "Preview's open."
+  }
+ ],
+ "open reminders": [
+  {
+   "file": "137.m4a",
+   "words": "Done, Reminders is open."
+  },
+  {
+   "file": "138.m4a",
+   "words": "Here's Reminders."
+  }
+ ],
+ "open shortcuts": [
+  {
+   "file": "139.m4a",
+   "words": "Done, Shortcuts is open."
+  },
+  {
+   "file": "140.m4a",
+   "words": "Here's Shortcuts."
+  }
+ ],
+ "open stocks": [
+  {
+   "file": "141.m4a",
+   "words": "Done, Stocks is open."
+  },
+  {
+   "file": "142.m4a",
+   "words": "Here's Stocks."
+  }
+ ],
+ "open system settings": [
+  {
+   "file": "143.m4a",
+   "words": "Done, System Settings is open."
+  },
+  {
+   "file": "144.m4a",
+   "words": "Here's System Settings."
+  }
+ ],
+ "open terminal": [
+  {
+   "file": "145.m4a",
+   "words": "Terminal's open."
+  },
+  {
+   "file": "146.m4a",
+   "words": "Here's Terminal."
+  }
+ ],
+ "open weather": [
+  {
+   "file": "147.m4a",
+   "words": "Weather's open."
+  },
+  {
+   "file": "148.m4a",
+   "words": "Here's Weather."
+  }
+ ],
+ "open spotify": [
+  {
+   "file": "149.m4a",
+   "words": "Spotify's open."
+  },
+  {
+   "file": "150.m4a",
+   "words": "Here's Spotify."
+  }
+ ],
+ "open slack": [
+  {
+   "file": "151.m4a",
+   "words": "Slack's open."
+  },
+  {
+   "file": "152.m4a",
+   "words": "Here's Slack."
+  }
+ ],
+ "open notion": [
+  {
+   "file": "153.m4a",
+   "words": "Notion's open."
+  }
+ ],
+ "open figma": [
+  {
+   "file": "155.m4a",
+   "words": "Figma's open."
+  },
+  {
+   "file": "156.m4a",
+   "words": "Here's Figma."
+  }
+ ],
+ "open linear": [
+  {
+   "file": "157.m4a",
+   "words": "Linear's open."
+  },
+  {
+   "file": "158.m4a",
+   "words": "Here's Linear."
+  }
+ ],
+ "open discord": [
+  {
+   "file": "159.m4a",
+   "words": "Discord's open."
+  },
+  {
+   "file": "160.m4a",
+   "words": "Here's Discord."
+  }
+ ],
+ "open whatsapp": [
+  {
+   "file": "161.m4a",
+   "words": "WhatsApp's open."
+  },
+  {
+   "file": "162.m4a",
+   "words": "Here's WhatsApp."
+  }
+ ],
+ "open telegram": [
+  {
+   "file": "163.m4a",
+   "words": "Telegram's open."
+  },
+  {
+   "file": "164.m4a",
+   "words": "Here's Telegram."
+  }
+ ],
+ "open arc": [
+  {
+   "file": "166.m4a",
+   "words": "Here's Arc."
+  }
+ ],
+ "open microsoft word": [
+  {
+   "file": "167.m4a",
+   "words": "Microsoft Word's open."
+  },
+  {
+   "file": "168.m4a",
+   "words": "Here's Microsoft Word."
+  }
+ ],
+ "open microsoft excel": [
+  {
+   "file": "169.m4a",
+   "words": "Microsoft Excel's open."
+  },
+  {
+   "file": "170.m4a",
+   "words": "Here's Microsoft Excel."
+  }
+ ],
+ "open microsoft powerpoint": [
+  {
+   "file": "171.m4a",
+   "words": "Microsoft PowerPoint's open."
+  },
+  {
+   "file": "172.m4a",
+   "words": "Here's Microsoft PowerPoint."
+  }
+ ],
+ "open microsoft teams": [
+  {
+   "file": "173.m4a",
+   "words": "Done, Microsoft Teams is open."
+  },
+  {
+   "file": "174.m4a",
+   "words": "Here's Microsoft Teams."
+  }
+ ],
+ "open microsoft outlook": [
+  {
+   "file": "175.m4a",
+   "words": "Microsoft Outlook's open."
+  },
+  {
+   "file": "176.m4a",
+   "words": "Here's Microsoft Outlook."
+  }
+ ],
+ "open visual studio code": [
+  {
+   "file": "177.m4a",
+   "words": "Visual Studio Code's open."
+  },
+  {
+   "file": "178.m4a",
+   "words": "Here's Visual Studio Code."
+  }
+ ],
+ "open imovie": [
+  {
+   "file": "179.m4a",
+   "words": "Eye Movie's open."
+  }
+ ],
+ "open xcode": [
+  {
+   "file": "181.m4a",
+   "words": "Ex Code's open."
+  },
+  {
+   "file": "182.m4a",
+   "words": "Here's Ex Code."
+  }
+ ],
+ "open tv": [
+  {
+   "file": "183.m4a",
+   "words": "Apple TV's open."
+  },
+  {
+   "file": "184.m4a",
+   "words": "Here's Apple TV."
+  }
+ ],
+ "open zoom.us": [
+  {
+   "file": "185.m4a",
+   "words": "Zoom's open."
+  }
+ ],
+ "open home": [
+  {
+   "file": "187.m4a",
+   "words": "Home's open."
+  },
+  {
+   "file": "188.m4a",
+   "words": "Here's Home."
+  }
+ ],
+ "open findmy": [
+  {
+   "file": "190.m4a",
+   "words": "Here's Find My."
+  }
+ ],
+ "open voicememos": [
+  {
+   "file": "191.m4a",
+   "words": "Done, Voice Memos is open."
+  },
+  {
+   "file": "192.m4a",
+   "words": "Here's Voice Memos."
+  }
+ ],
+ "open quicktime player": [
+  {
+   "file": "193.m4a",
+   "words": "QuickTime's open."
+  },
+  {
+   "file": "194.m4a",
+   "words": "Here's QuickTime."
+  }
+ ],
+ "open wispr flow": [
+  {
+   "file": "195.m4a",
+   "words": "Whisper Flow's open."
+  },
+  {
+   "file": "196.m4a",
+   "words": "Here's Whisper Flow."
+  }
+ ],
+ "open textedit": [
+  {
+   "file": "197.m4a",
+   "words": "Text Edit's open."
+  },
+  {
+   "file": "198.m4a",
+   "words": "Here's Text Edit."
+  }
+ ],
+ "open chatgpt": [
+  {
+   "file": "199.m4a",
+   "words": "Chat G P T's open."
+  },
+  {
+   "file": "200.m4a",
+   "words": "Here's Chat G P T."
+  }
+ ],
+ "open 1password": [
+  {
+   "file": "201.m4a",
+   "words": "One Password's open."
+  },
+  {
+   "file": "202.m4a",
+   "words": "Here's One Password."
+  }
+ ],
+ "open downloads": [
+  {
+   "file": "203.m4a",
+   "words": "Done, your Downloads folder is open."
+  },
+  {
+   "file": "204.m4a",
+   "words": "Here's your Downloads folder."
+  }
+ ],
+ "open documents": [
+  {
+   "file": "205.m4a",
+   "words": "Done, your Documents folder is open."
+  },
+  {
+   "file": "206.m4a",
+   "words": "Here's your Documents folder."
+  }
+ ],
+ "open desktop": [
+  {
+   "file": "207.m4a",
+   "words": "Your Desktop's open."
+  },
+  {
+   "file": "208.m4a",
+   "words": "Here's your Desktop."
+  }
+ ],
+ "open pictures": [
+  {
+   "file": "209.m4a",
+   "words": "Done, your Pictures folder is open."
+  },
+  {
+   "file": "210.m4a",
+   "words": "Here's your Pictures folder."
+  }
+ ],
+ "open movies": [
+  {
+   "file": "211.m4a",
+   "words": "Done, your Movies folder is open."
+  },
+  {
+   "file": "212.m4a",
+   "words": "Here's your Movies folder."
+  }
+ ],
+ "open applications": [
+  {
+   "file": "213.m4a",
+   "words": "Done, your Applications folder is open."
+  },
+  {
+   "file": "214.m4a",
+   "words": "Here's your Applications folder."
+  }
+ ],
+ "open youtube.com": [
+  {
+   "file": "215.m4a",
+   "words": "YouTube's open."
+  },
+  {
+   "file": "216.m4a",
+   "words": "Here's YouTube."
+  }
+ ],
+ "open mail.google.com": [
+  {
+   "file": "217.m4a",
+   "words": "Gmail's open."
+  }
+ ],
+ "open google.com": [
+  {
+   "file": "219.m4a",
+   "words": "Google's open."
+  },
+  {
+   "file": "220.m4a",
+   "words": "Here's Google."
+  }
+ ],
+ "open github.com": [
+  {
+   "file": "221.m4a",
+   "words": "Git Hub's open."
+  },
+  {
+   "file": "222.m4a",
+   "words": "Here's Git Hub."
+  }
+ ],
+ "open linkedin.com": [
+  {
+   "file": "223.m4a",
+   "words": "Linked In's open."
+  },
+  {
+   "file": "224.m4a",
+   "words": "Here's Linked In."
+  }
+ ],
+ "open x.com": [
+  {
+   "file": "226.m4a",
+   "words": "Here's Ex."
+  }
+ ],
+ "open instagram.com": [
+  {
+   "file": "227.m4a",
+   "words": "Instagram's open."
+  },
+  {
+   "file": "228.m4a",
+   "words": "Here's Instagram."
+  }
+ ],
+ "open facebook.com": [
+  {
+   "file": "229.m4a",
+   "words": "Facebook's open."
+  },
+  {
+   "file": "230.m4a",
+   "words": "Here's Facebook."
+  }
+ ],
+ "open reddit.com": [
+  {
+   "file": "232.m4a",
+   "words": "Here's Reddit."
+  }
+ ],
+ "open netflix.com": [
+  {
+   "file": "233.m4a",
+   "words": "Netflix's open."
+  },
+  {
+   "file": "234.m4a",
+   "words": "Here's Netflix."
+  }
+ ],
+ "open amazon.com": [
+  {
+   "file": "235.m4a",
+   "words": "Amazon's open."
+  },
+  {
+   "file": "236.m4a",
+   "words": "Here's Amazon."
+  }
+ ],
+ "open wikipedia.org": [
+  {
+   "file": "237.m4a",
+   "words": "Wikipedia's open."
+  },
+  {
+   "file": "238.m4a",
+   "words": "Here's Wikipedia."
+  }
+ ],
+ "open docs.google.com": [
+  {
+   "file": "239.m4a",
+   "words": "Done, Google Docs is open."
+  },
+  {
+   "file": "240.m4a",
+   "words": "Here's Google Docs."
+  }
+ ],
+ "open sheets.google.com": [
+  {
+   "file": "241.m4a",
+   "words": "Done, Google Sheets is open."
+  },
+  {
+   "file": "242.m4a",
+   "words": "Here's Google Sheets."
+  }
+ ],
+ "open drive.google.com": [
+  {
+   "file": "243.m4a",
+   "words": "Google Drive's open."
+  },
+  {
+   "file": "244.m4a",
+   "words": "Here's Google Drive."
+  }
+ ],
+ "open calendar.google.com": [
+  {
+   "file": "245.m4a",
+   "words": "Google Calendar's open."
+  },
+  {
+   "file": "246.m4a",
+   "words": "Here's Google Calendar."
+  }
+ ],
+ "open maps.google.com": [
+  {
+   "file": "247.m4a",
+   "words": "Done, Google Maps is open."
+  },
+  {
+   "file": "248.m4a",
+   "words": "Here's Google Maps."
+  }
+ ],
+ "which video": [
+  {
+   "file": "249.m4a",
+   "words": "Which video, Master Bruce?"
+  },
+  {
+   "file": "250.m4a",
+   "words": "Which one would you like?"
+  }
+ ],
+ "not here": [
+  {
+   "file": "251.m4a",
+   "words": "Hmm. I can't see that on this page."
+  },
+  {
+   "file": "252.m4a",
+   "words": "I'm afraid that isn't on this page."
+  }
+ ],
+ "no video": [
+  {
+   "file": "253.m4a",
+   "words": "Hmm. I couldn't find that video."
+  },
+  {
+   "file": "254.m4a",
+   "words": "Ah, no video like that, I'm sorry."
+  }
+ ],
+ "by hand": [
+  {
+   "file": "255.m4a",
+   "words": "That one is safer to press yourself."
+  }
+ ],
+ "to what": [
+  {
+   "file": "256.m4a",
+   "words": "What should I change it to?"
+  },
+  {
+   "file": "257.m4a",
+   "words": "Change it to what, Master Bruce?"
+  }
+ ],
+ "not that day": [
+  {
+   "file": "258.m4a",
+   "words": "That day isn't available."
+  },
+  {
+   "file": "259.m4a",
+   "words": "I can't pick that day."
+  }
+ ],
+ "number": [
+  {
+   "file": "260.m4a",
+   "words": "Which one?"
+  },
+  {
+   "file": "261.m4a",
+   "words": "Which number?"
+  }
+ ],
+ "sure": [
+  {
+   "file": "262.m4a",
+   "words": "Shall I go ahead, Master Bruce?"
+  },
+  {
+   "file": "263.m4a",
+   "words": "Are you sure? Just say yes."
+  }
+ ],
+ "asks": [
+  {
+   "file": "264.m4a",
+   "words": "Ah, it's asking you something first."
+  },
+  {
+   "file": "265.m4a",
+   "words": "It needs an answer from you first."
+  }
+ ],
+ "open web.whatsapp.com": [
+  {
+   "file": "161.m4a",
+   "words": "WhatsApp's open."
+  },
+  {
+   "file": "162.m4a",
+   "words": "Here's WhatsApp."
+  }
+ ],
+ "open chatgpt.com": [
+  {
+   "file": "199.m4a",
+   "words": "Chat G P T's open."
+  },
+  {
+   "file": "200.m4a",
+   "words": "Here's Chat G P T."
+  }
+ ],
+ "open claude.ai": [
+  {
+   "file": "084.m4a",
+   "words": "Here's Claude."
+  }
+ ],
+ "open app.slack.com": [
+  {
+   "file": "151.m4a",
+   "words": "Slack's open."
+  },
+  {
+   "file": "152.m4a",
+   "words": "Here's Slack."
+  }
+ ],
+ "open open.spotify.com": [
+  {
+   "file": "149.m4a",
+   "words": "Spotify's open."
+  },
+  {
+   "file": "150.m4a",
+   "words": "Here's Spotify."
+  }
+ ],
+ "open notion.so": [
+  {
+   "file": "153.m4a",
+   "words": "Notion's open."
+  }
+ ],
+ "open figma.com": [
+  {
+   "file": "155.m4a",
+   "words": "Figma's open."
+  },
+  {
+   "file": "156.m4a",
+   "words": "Here's Figma."
+  }
+ ],
+ "open linear.app": [
+  {
+   "file": "157.m4a",
+   "words": "Linear's open."
+  },
+  {
+   "file": "158.m4a",
+   "words": "Here's Linear."
+  }
+ ],
+ "open outlook.office.com": [
+  {
+   "file": "175.m4a",
+   "words": "Microsoft Outlook's open."
+  },
+  {
+   "file": "176.m4a",
+   "words": "Here's Microsoft Outlook."
+  }
+ ],
+ "open zoom.us/": [
+  {
+   "file": "185.m4a",
+   "words": "Zoom's open."
+  }
+ ],
+ "open discord.com/app": [
+  {
+   "file": "159.m4a",
+   "words": "Discord's open."
+  },
+  {
+   "file": "160.m4a",
+   "words": "Here's Discord."
+  }
+ ]
+}

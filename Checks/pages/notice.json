@@ -1,0 +1,64 @@
+{
+ "title": "Visiting the Lakeside Museum",
+ "tree": {
+  "text": "",
+  "heading": false,
+  "children": [
+   {
+    "text": "Plan your visit",
+    "heading": true,
+    "children": []
+   },
+   {
+    "text": "Tickets",
+    "heading": true,
+    "children": []
+   },
+   {
+    "text": "Adults pay $18, seniors $12 and students $9. Children under 12 enter free.",
+    "heading": false,
+    "children": []
+   },
+   {
+    "text": "Tickets can be bought at the door. Booking ahead is not required.",
+    "heading": false,
+    "children": []
+   },
+   {
+    "text": "Opening hours",
+    "heading": true,
+    "children": []
+   },
+   {
+    "text": "The museum is open from 10 am to 5 pm and closed on Mondays.",
+    "heading": false,
+    "children": []
+   },
+   {
+    "text": "The entrance is at 4 Mill Street.",
+    "heading": false,
+    "children": []
+   },
+   {
+    "text": "Buy tickets",
+    "item": 0,
+    "heading": false,
+    "children": []
+   }
+  ]
+ },
+ "items": [
+  {
+   "label": "Buy tickets",
+   "kind": "link",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": false,
+   "enabled": true,
+   "opens": false
+  }
+ ]
+}

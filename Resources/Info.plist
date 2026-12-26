@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleIdentifier</key><string>local.masterbruce</string>
+  <key>CFBundleDisplayName</key><string>Master Bruce</string>
+  <key>CFBundleName</key><string>Master Bruce</string>
+  <key>CFBundleExecutable</key><string>Alfred</string>
+  <key>CFBundleIconFile</key><string>Alfred</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>0.26</string>
+  <key>CFBundleVersion</key><string>27</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>LSUIElement</key><true/>
+  <key>NSCameraUsageDescription</key><string>Master Bruce uses the camera to see which screen you are looking at and to read hand gestures. Video is processed on this Mac and never saved.</string>
+  <key>NSMicrophoneUsageDescription</key><string>Alfred listens for voice commands when you ask it to. Speech is turned into text on this Mac and never saved. The text of questions, searches and things to play goes online; nothing else does.</string>
+  <key>NSAppleEventsUsageDescription</key><string>Alfred writes a note in Notes when you ask it to.</string>
+  <key>NSSpeechRecognitionUsageDescription</key><string>Alfred turns your voice commands into actions on this Mac.</string>
+</dict></plist>

@@ -1,0 +1,64 @@
+{
+ "title": "Saltmarsh Lighthouse - Example Encyclopedia",
+ "tree": {
+  "text": "",
+  "heading": false,
+  "children": [
+   {
+    "text": "Saltmarsh Lighthouse",
+    "heading": true,
+    "children": []
+   },
+   {
+    "text": "Saltmarsh Lighthouse is a stone lighthouse on the invented coast of Merrow. It is 41 metres (135 ft) tall and was first lit on 3 May 1868.",
+    "heading": false,
+    "children": []
+   },
+   {
+    "text": "History",
+    "heading": true,
+    "children": []
+   },
+   {
+    "text": "It was designed by the engineer Odile Farrant, who also designed the harbour wall. Building took six years because the sea carried away the first foundations in the winter of 1863.",
+    "heading": false,
+    "children": []
+   },
+   {
+    "text": "Odile Farrant died in 1901. Her drawings are kept in the town library.",
+    "heading": false,
+    "children": []
+   },
+   {
+    "text": "Today",
+    "heading": true,
+    "children": []
+   },
+   {
+    "text": "The light has worked without a keeper since 1984. Visitors may climb the 196 steps on summer weekends.",
+    "heading": false,
+    "children": []
+   },
+   {
+    "text": "Edit this page",
+    "item": 0,
+    "heading": false,
+    "children": []
+   }
+  ]
+ },
+ "items": [
+  {
+   "label": "Edit this page",
+   "kind": "link",
+   "url": "",
+   "under": "",
+   "group": "",
+   "by": "",
+   "value": "",
+   "heading": false,
+   "enabled": true,
+   "opens": false
+  }
+ ]
+}
